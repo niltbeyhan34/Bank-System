@@ -1,4 +1,4 @@
-# 🏦 Bank System in C
+# Bank System in C
 
 A simple console-based banking system developed in C.
 
